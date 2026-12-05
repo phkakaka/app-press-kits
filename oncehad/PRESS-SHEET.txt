@@ -1,0 +1,29 @@
+OnceHad — Press Kit Fact Sheet (v0.3.5)
+========================================
+
+App Name: OnceHad
+Tagline: Turn every phone & gadget you've owned into a timeline poster
+Category: Utilities / Lifestyle
+Platform: iOS (iPhone)
+Version: 0.3.5
+Developer: Samuel Wang (Tao Wang / 王涛)
+App Store (US): https://apps.apple.com/us/app/oncehad/id6832196270
+
+Pricing & Business Model
+------------------------
+- Free to download and log up to 10 devices (includes Timeline poster export)
+- OnceHad Pro: One-time non-consumable purchase (no subscription)
+- Zero ads, zero account required, zero tracking
+
+Key Highlights
+--------------
+- Built-in offline catalog of 3,400+ phones, earbuds, and watches (since 2000), plus Custom entries for laptops, cameras, and retro hardware
+- Specs auto-fill when picking a model, with purchase date, active status, and spending tally
+- Poster Studio: 3 poster layouts (Timeline, Year grid, Minimal list) & 3 visual themes (Toy Box, Editorial, Dark), exported watermark-free at 1080x2700
+- 100% local storage with full backup & restore on new devices
+
+Contact
+-------
+Samuel Wang
+Email: phka11@126.com
+X: @samuel50681
