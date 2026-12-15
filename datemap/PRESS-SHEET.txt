@@ -1,34 +1,30 @@
-DateMap — Press Kit Fact Sheet (v1.29)
+DateMap — Press Kit Fact Sheet (v1.33)
 ========================================
 
 App Name: DateMap - Calendar & Countdown
-Tagline: Whole-month calendar widgets with continuous multi-day event bars
+Tagline: Whole-month calendar widgets with continuous multi-day bars & Apple Reminders sync
 Category: Productivity
 Platform: iOS (iPhone)
-Version: 1.29
-Developer: Samuel Wang (Tao Wang / 王涛)
+Version: 1.33
+Developer: Samuel Wang (Tao Wang)
 App Store (US): https://apps.apple.com/us/app/datemap-calendar-countdown/id6815423476
-Privacy Policy: https://phkakaka.github.io/monthglance-legal/privacy/
-Support URL: https://phkakaka.github.io/monthglance-legal/support/
 
 Pricing & Business Model
 ------------------------
 - Free core app with full month view and Apple Calendar two-way sync
-- DateMap Pro: One-time non-consumable purchase (no subscription)
+- DateMap Pro: One-time non-consumable unlock (no subscription; check App Store for regional pricing)
 - Zero ads, zero account, no developer server (runs on-device via EventKit)
 
-Key Highlights (v1.29)
+Key Highlights (v1.33)
 ----------------------
-- Whole-month grid with continuous multi-day bars (both in-app and on Home Screen widgets)
-- Two-way Apple Calendar sync + local reminders
-- Countdown rings, progress bar widgets, and shareable countdown cards
-- Built-in Focus Timer with focus tags and daily/weekly stats (new in v1.29)
-- Quick event templates with natural-language entry and overlap alerts
-- 6 color themes and adjustable event color intensity
-- Note: Home Screen widget labels/text are in Chinese by design; main app UI is fully localized in English
+- Whole-month grid with continuous multi-day bars across trips and schedules (both in-app and on Home Screen widgets)
+- Two-way Apple Calendar & Apple Reminders sync on-device via EventKit, with instant check-off sync
+- Refreshed v1.33 interface: separated rounded day cards, 6 harmonized Pro themes with matching full-color widgets, and gradient countdown progress rings
+- Upcoming Agenda view, multi-select alerts, custom repeat intervals, quick templates, and built-in Focus Timer
+- Note for reviewers: the main app UI is fully localized in English, while Home Screen widget labels/text remain in Chinese by design
 
 Contact
 -------
 Samuel Wang
-Email: phka11@126.com
+Email: phkakaka11@gmail.com
 X: @samuel50681

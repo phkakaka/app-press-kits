@@ -1,22 +1,22 @@
 # Indie iOS Press Kits — Samuel Wang
 
-Official media assets, app icons, high-resolution English screenshots, and fact sheets for press, newsletters, and reviewers.
+Official media assets, app icons, high-resolution English screenshots (both framed App Store slides and clean unframed raw screenshots), and fact sheets for press, newsletters, and reviewers.
 
 ## Apps
 
-| App | Tagline | App Store (US) | Press Kit |
-|---|---|---|---|
-| **OnceHad** (`v0.3.5`) | Turn every phone & gadget you've owned into a timeline poster | [App Store](https://apps.apple.com/us/app/oncehad/id6832196270) | [View `oncehad/`](./oncehad/) |
-| **DateMap** (`v1.29`) | Whole-month calendar widgets with continuous multi-day event bars | [App Store](https://apps.apple.com/us/app/datemap-calendar-countdown/id6815423476) | [View `datemap/`](./datemap/) |
+| App | Version | Tagline | App Store (US) | Press Kit |
+|---|---|---|---|---|
+| **OnceHad** | `v1.0.1` | Offline gadget archive & timeline poster maker for tech you've owned | [App Store](https://apps.apple.com/us/app/oncehad/id6832196270) | [View `oncehad/`](./oncehad/) |
+| **DateMap** | `v1.33` | Whole-month calendar widgets with continuous multi-day bars & Apple Reminders sync | [App Store](https://apps.apple.com/us/app/datemap-calendar-countdown/id6815423476) | [View `datemap/`](./datemap/) |
 
 ## Quick Downloads
 
-Check [Releases](https://github.com/phkakaka/app-press-kits/releases) for direct `.zip` bundles (`OnceHad-Press-Kit.zip` & `DateMap-Press-Kit.zip`), or browse individual PNG files in the folders above.
+Check [Releases](https://github.com/phkakaka/app-press-kits/releases/latest) for direct `.zip` bundles (`OnceHad-Press-Kit.zip` & `DateMap-Press-Kit.zip`), or browse individual PNG files in the folders above (clean unframed screenshots are under `oncehad/raw/` and `datemap/raw/`).
 
-## Contact & Promo Codes
+## Contact & Offer Codes
 
 - **Developer**: Samuel Wang
-- **Email**: `phka11@126.com`
+- **Email**: `phkakaka11@gmail.com`
 - **X**: [@samuel50681](https://x.com/samuel50681)
 
-Promo codes for Pro unlocks are available on request for press and reviewers.
+Free Pro offer links are available on request for press and reviewers.
