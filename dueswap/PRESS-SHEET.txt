@@ -1,0 +1,29 @@
+DueSwap: Filter & Swap Tracker — Press & Fact Sheet
+====================================================
+
+App Name:       DueSwap: Filter & Swap Tracker (Chinese: 换新记)
+Version:        1.0
+Platform:       iPhone (iOS 18+)
+Developer:      Samuel Wang (Solo Indie Developer)
+App Store URL:  https://apps.apple.com/us/app/dueswap-filter-swap-tracker/id6850239857
+Press Kit:      https://phkakaka.github.io/app-press-kits/dueswap/
+Privacy Policy: https://phkakaka.github.io/monthglance-legal/dueswap/privacy/
+Contact:        phkakaka11@gmail.com | X: @samuel50681
+
+One-Line Pitch
+--------------
+A Braun / Dieter Rams-inspired offline iPhone gauge that tracks when household essentials (water filters, toothbrush heads, pet filters, HVAC filters, sponges) need replacing — with interactive widgets, model-number notes, and free annual cost tracking.
+
+Key Highlights
+--------------
+- Tactile 20-Segment LED Lifespan Bar: See remaining life at a glance in crisp green, amber, and red — tap Swap to reset the cycle with haptic feedback.
+- 113 Ready-Made Household Templates: 8 everyday categories (Water, Kitchen, Personal Care, Bedding, Appliances, Pets, Car, Tech) — set up your home in 10 seconds.
+- One-Tap Model-Number Copy & Free Cost Analytics: Save exact filter/part model numbers so you never dig through old receipts again. Daily and annual cost stats are completely free for all users.
+- Interactive Home Screen Widgets: Small, Medium, and Large gauges with one-tap Swap right from your Home Screen.
+- Evening Home-Hour Reminders: Gentle reminders at 8:00 PM when you're actually home.
+- 4 Hardware-Inspired Finishes: Anodized Silver (free), Matte Black, Olive Field, and Studio Warm.
+- Zero Subscriptions & 100% Local: No account, no cloud tracking, no ads. Free core app; DueSwap Pro is a single one-time unlock ($2.99 US / ¥18 CN) for unlimited items, all 4 finishes, and Large/Lock Screen widgets.
+
+Promo / Offer Codes
+-------------------
+Reviewers and editors can request 0-cost Pro offer codes anytime via phkakaka11@gmail.com.
