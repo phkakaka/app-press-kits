@@ -2,7 +2,7 @@ DueSwap: Filter & Swap Tracker — Press & Fact Sheet
 ====================================================
 
 App Name:       DueSwap: Filter & Swap Tracker (Chinese: 换新记)
-Version:        1.0
+Version:        1.1.4
 Platform:       iPhone (iOS 18+)
 Developer:      Samuel Wang (Solo Indie Developer)
 App Store URL:  https://apps.apple.com/us/app/dueswap-filter-swap-tracker/id6850239857
@@ -12,17 +12,17 @@ Contact:        phkakaka11@gmail.com | X: @samuel50681
 
 One-Line Pitch
 --------------
-A Braun / Dieter Rams-inspired offline iPhone gauge that tracks when household essentials (water filters, toothbrush heads, pet filters, HVAC filters, sponges) need replacing — with interactive widgets, model-number notes, and free annual cost tracking.
+An offline precision-instrument iPhone gauge with 87 custom matte 3D object icons that tracks when household essentials (water filters, toothbrush heads, car filters, pet filters, smart-lock batteries) need replacing — with stock tracking, interactive widgets, model-number copy, and free category spend analytics.
 
 Key Highlights
 --------------
-- Tactile 20-Segment LED Lifespan Bar: See remaining life at a glance in crisp green, amber, and red — tap Swap to reset the cycle with haptic feedback.
-- 113 Ready-Made Household Templates: 8 everyday categories (Water, Kitchen, Personal Care, Bedding, Appliances, Pets, Car, Tech) — set up your home in 10 seconds.
-- One-Tap Model-Number Copy & Free Cost Analytics: Save exact filter/part model numbers so you never dig through old receipts again. Daily and annual cost stats are completely free for all users.
+- 87 Matte 3D Object Icons & 20-Segment Lifespan Bars: Spot every item instantly in crisp green, amber, and red, with a 3-second accidental-tap guard on Swap.
+- 9 Scenes & 134 Ready-Made Templates: Water, Kitchen, Personal Care, Bath & Bedding, Appliances, Pets, Auto (17 items), Tech, and Power & Safety (14 items) — with Year/Month/Day wheel cycles up to 5 years.
+- Spare Stock Tracking & One-Tap Restock List: Automatically deducts spare inventory on swap and builds a one-tap restock shopping list.
+- One-Tap Model-Number Copy & Free Spend Analytics: Save exact filter/part model numbers. Daily, monthly, and annual spend breakdown by category is completely free for all users.
 - Interactive Home Screen Widgets: Small, Medium, and Large gauges with one-tap Swap right from your Home Screen.
 - Evening Home-Hour Reminders: Gentle reminders at 8:00 PM when you're actually home.
-- 4 Hardware-Inspired Finishes: Anodized Silver (free), Matte Black, Olive Field, and Studio Warm.
-- Zero Subscriptions & 100% Local: No account, no cloud tracking, no ads. Free core app; DueSwap Pro is a single one-time unlock ($2.99 US / ¥18 CN) for unlimited items, all 4 finishes, and Large/Lock Screen widgets.
+- Zero Subscriptions & 100% Local: No account, no cloud tracking, no ads. Free core app (3 items + free spend analytics); DueSwap Pro is a single one-time unlock ($2.99 US / ¥18 CN).
 
 Promo / Offer Codes
 -------------------
